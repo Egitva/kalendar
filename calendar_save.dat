@@ -1,4 +1,16 @@
 # SpriteCalendar save
+[settings]
+sprites=0
+fakeVotes=1
+themeBg=#ffffff
+themeText=#282828
+themeAccent=#1e64b4
+themeHeader=#ffffff
+themePanel=#fafafc
+widgetBg=#fafafc
+widgetText=#1e1e1e
+widgetBorder=#50505a
+widgetAccent=#1e64b4
 [deleted]
 [types]
 Обычное
